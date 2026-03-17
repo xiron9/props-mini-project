@@ -1,0 +1,73 @@
+export const data = [
+  {
+    id: 1,
+    name: "Agra",
+    info: "Agra is a city in northern India, known for the iconic Taj Mahal, a stunning white marble mausoleum built by Mughal emperor Shah Jahan.",
+    image: "https://cdn.thecodehelp.in/Agra.jpeg",
+    price: "35,758",
+  },
+  {
+    id: 2,
+    name: "Jaipur",
+    info: "Jaipur is the capital city of Rajasthan, famous for its pink buildings, royal palaces, and historical forts. It is also called the Pink City.",
+    image: "https://cdn.thecodehelp.in/Jaipur.jpeg",
+    price: "82,560",
+  },
+  {
+    id: 3,
+    name: "Goa",
+    info: "Goa is a small state on India's western coast, known for its beautiful beaches, vibrant nightlife, and Portuguese-influenced architecture.",
+    image: "https://cdn.thecodehelp.in/Goa.jpeg",
+    price: "29,695",
+  },
+  {
+    id: 4,
+    name: "Varanasi",
+    info: "Varanasi is one of the oldest cities in the world and a major spiritual hub located on the banks of the holy Ganges river.",
+    image: "https://cdn.thecodehelp.in/Varanasi.jpeg",
+    price: "31,095",
+  },
+  {
+    id: 5,
+    name: "Darjeeling",
+    info: "Darjeeling is a famous hill station in West Bengal known for its tea gardens, toy train, and stunning views of the Himalayas.",
+    image: "https://cdn.thecodehelp.in/Darjeeling.jpeg",
+    price: "28,999",
+  },
+  {
+    id: 6,
+    name: "Jaisalmer",
+    info: "Jaisalmer is known as the Golden City of India, famous for its sandstone architecture and the magnificent Jaisalmer Fort.",
+    image: "https://cdn.thecodehelp.in/Jaisalmer.jpeg",
+    price: "68,450",
+  },
+  {
+    id: 7,
+    name: "Kochi",
+    info: "Kochi is a port city in Kerala known for its Chinese fishing nets, colonial architecture, and vibrant cultural heritage.",
+    image: "https://cdn.thecodehelp.in/Kochi.jpeg",
+    price: "47,200",
+  },
+  {
+    id: 8,
+    name: "Udaipur",
+    info: "Udaipur is called the City of Lakes and is famous for its beautiful palaces, lakes, and romantic heritage architecture.",
+    image: "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/city/explore/221.jpg",
+    price: "54,900",
+  },
+  {
+    id: 9,
+    name: "Manali",
+    info: "Manali is a popular hill station in Himachal Pradesh known for its snow-capped mountains, adventure sports, and scenic landscapes.",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFRJjoiAICftM3tnDm-1jx78lwxvAYxTv_Dg&s",
+    price: "39,800",
+  },
+  {
+    id: 10,
+    name: "Mysore",
+    info: "Mysore is famous for the Mysore Palace, royal heritage, and the grand Dasara festival celebrated every year.",
+    image: "https://www.fabhotels.com/blog/wp-content/uploads/2019/05/Mysore-palace_600.jpg",
+    price: "44,500",
+  },
+];
+
